@@ -1,0 +1,10 @@
+[package]
+name = "linerate"
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[dependencies]
+bytes = "1"
+crc32fast = "1.5.2"
+tokio = { version = "1", features = ["io-util", "macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
